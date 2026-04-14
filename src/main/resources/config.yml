@@ -1,0 +1,102 @@
+prefix: '&8[&6EssentialX&8]&r'
+
+messages:
+  no-permission: '&cYou do not have permission to use this command.'
+  player-not-found: '&cPlayer not found.'
+  player-offline: '&cPlayer is offline.'
+  reload-success: '&aConfiguration reloaded successfully.'
+  teleport-success: '&aTeleported successfully.'
+  teleport-countdown: '&eTeleporting in {seconds} seconds...'
+  warp-not-found: '&cWarp not found.'
+  warp-created: '&aWarp &e{name}&a created successfully.'
+  warp-deleted: '&aWarp &e{name}&a deleted successfully.'
+  warp-list: '&aAvailable warps: &e{warps}'
+  kit-not-found: '&cKit not found.'
+  kit-cooldown: '&cYou must wait &e{time}&c before using this kit again.'
+  kit-received: '&aYou received the &e{name}&a kit.'
+  kit-created: '&aKit &e{name}&a created with &e{cooldown}&a seconds cooldown.'
+  kit-deleted: '&aKit &e{name}&a deleted successfully.'
+  kit-list: '&aAvailable kits: &e{kits}'
+  balance-self: '&aYour balance: &e${balance}'
+  balance-other: '&e{player}&a''s balance: &e${balance}'
+  pay-success: '&aYou paid &e{player}&a $&e{amount}'
+  pay-received: '&aYou received &e${amount}&a from &e{player}'
+  insufficient-funds: '&cInsufficient funds.'
+  eco-give: '&aGave &e${amount}&a to &e{player}'
+  eco-take: '&aTook &e${amount}&a from &e{player}'
+  eco-set: '&aSet &e{player}&a''s balance to &e${amount}'
+  eco-reset: '&aReset &e{player}&a''s balance.'
+  home-not-found: '&cHome not found.'
+  home-set: '&aHome &e{name}&a set successfully.'
+  home-deleted: '&aHome &e{name}&a deleted successfully.'
+  home-limit: '&cYou have reached your home limit.'
+  home-list: '&aYour homes: &e{homes}'
+  kick-message: '&cYou have been kicked: &e{reason}'
+  kick-broadcast: '&e{player}&c was kicked: &e{reason}'
+  ban-message: '&cYou have been banned: &e{reason}'
+  ban-broadcast: '&e{player}&c was banned: &e{reason}'
+  unban-success: '&e{player}&a has been unbanned.'
+  mute-message: '&cYou have been muted for &e{duration}&c: &e{reason}'
+  mute-broadcast: '&e{player}&c was muted for &e{duration}&c: &e{reason}'
+  unmute-success: '&e{player}&a has been unmuted.'
+  muted-chat: '&cYou are muted and cannot chat.'
+  warn-message: '&cYou have been warned: &e{reason}'
+  warn-broadcast: '&e{player}&c was warned: &e{reason}'
+  inventory-cleared: '&aInventory cleared.'
+  fly-enabled: '&aFlight enabled.'
+  fly-disabled: '&cFlight disabled.'
+  god-enabled: '&aGod mode enabled.'
+  god-disabled: '&cGod mode disabled.'
+  healed: '&aYou have been healed.'
+  fed: '&aYou have been fed.'
+  spawn-set: '&aSpawn location set.'
+  spawn-teleport: '&aTeleported to spawn.'
+  msg-format: '&8[&e{sender}&8 -> &e{receiver}&8]&r {message}'
+  msg-reply-none: '&cYou have no one to reply to.'
+  ignore-added: '&aYou are now ignoring &e{player}'
+  ignore-removed: '&aYou are no longer ignoring &e{player}'
+  ignore-blocked: '&cThis player is ignoring you.'
+  socialspy-enabled: '&aSocial spy enabled.'
+  socialspy-disabled: '&cSocial spy disabled.'
+  socialspy-format: '&8[SPY]&r {message}'
+  rtp-searching: '&aSearching for safe location...'
+  rtp-success: '&aRandomly teleported!'
+  rtp-failed: '&cFailed to find safe location. Try again.'
+  hat-equipped: '&aHat equipped!'
+  hat-empty: '&cYou must hold an item to wear as a hat.'
+  nick-changed: '&aNickname changed to &e{nickname}'
+  nick-reset: '&aNickname reset.'
+  realname-result: '&e{nickname}&a''s real name is &e{realname}'
+  seen-online: '&e{player}&a is currently online.'
+  seen-never: '&e{player}&c has never joined the server.'
+  seen-offline: '&e{player}&a was last seen &e{time}&a ago.'
+  ping-self: '&aYour ping: &e{ping}ms'
+  ping-other: '&e{player}&a''s ping: &e{ping}ms'
+  afk-enabled: '&e{player}&7 is now AFK.'
+  afk-disabled: '&e{player}&7 is no longer AFK.'
+  broadcast-format: '&8[&cBROADCAST&8]&r {message}'
+  alert-title: '&c&lALERT'
+  alert-subtitle: '{message}'
+  motd-set: '&aMOTD updated.'
+  back-no-location: '&cNo previous location found.'
+  list-format: '&aOnline players &8(&e{online}&8/&e{max}&8)&a: &e{players}'
+  uptime-format: '&aServer uptime: &e{uptime}'
+  tps-format: '&aTPS: &e{tps}'
+
+spawn:
+  teleport-on-join: false
+  teleport-on-first-join: true
+
+rtp:
+  min-distance: 100
+  max-distance: 5000
+  max-attempts: 10
+  world: world
+
+economy:
+  starting-balance: 100.0
+  currency-symbol: $
+
+teleport:
+  delay: 3
+  cancel-on-move: true

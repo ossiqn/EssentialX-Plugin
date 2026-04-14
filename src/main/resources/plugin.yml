@@ -1,0 +1,287 @@
+name: EssentialX
+version: 1.0.0
+main: com.ossiqn.essentialx.EssentialX
+api-version: 1.16
+author: Ossiqn
+depend: [Vault]
+softdepend: []
+
+commands:
+  warp:
+    description: Teleport to a warp
+    usage: /<command> <name>
+    permission: essentialx.warp
+  setwarp:
+    description: Set a warp
+    usage: /<command> <name>
+    permission: essentialx.setwarp
+  delwarp:
+    description: Delete a warp
+    usage: /<command> <name>
+    permission: essentialx.delwarp
+  warps:
+    description: List all warps
+    usage: /<command>
+    permission: essentialx.warps
+  kit:
+    description: Get a kit
+    usage: /<command> <name>
+    permission: essentialx.kit
+  createkit:
+    description: Create a kit
+    usage: /<command> <name> <cooldown>
+    permission: essentialx.createkit
+  deletekit:
+    description: Delete a kit
+    usage: /<command> <name>
+    permission: essentialx.deletekit
+  kits:
+    description: List all kits
+    usage: /<command>
+    permission: essentialx.kits
+  balance:
+    description: Check your balance
+    usage: /<command>
+    aliases: [bal, money]
+    permission: essentialx.balance
+  pay:
+    description: Pay another player
+    usage: /<command> <player> <amount>
+    permission: essentialx.pay
+  baltop:
+    description: View top balances
+    usage: /<command>
+    permission: essentialx.baltop
+  eco:
+    description: Economy admin commands
+    usage: /<command> <give|take|set|reset> <player> <amount>
+    permission: essentialx.eco
+  home:
+    description: Teleport to your home
+    usage: /<command> [name]
+    permission: essentialx.home
+  sethome:
+    description: Set a home
+    usage: /<command> <name>
+    permission: essentialx.sethome
+  delhome:
+    description: Delete a home
+    usage: /<command> <name>
+    permission: essentialx.delhome
+  homes:
+    description: List your homes
+    usage: /<command>
+    permission: essentialx.homes
+  kick:
+    description: Kick a player
+    usage: /<command> <player> <reason>
+    permission: essentialx.kick
+  ban:
+    description: Ban a player
+    usage: /<command> <player> <reason>
+    permission: essentialx.ban
+  unban:
+    description: Unban a player
+    usage: /<command> <player>
+    permission: essentialx.unban
+  mute:
+    description: Mute a player
+    usage: /<command> <player> <duration> <reason>
+    permission: essentialx.mute
+  unmute:
+    description: Unmute a player
+    usage: /<command> <player>
+    permission: essentialx.unmute
+  warn:
+    description: Warn a player
+    usage: /<command> <player> <reason>
+    permission: essentialx.warn
+  clear:
+    description: Clear inventory
+    usage: /<command> [player]
+    permission: essentialx.clear
+  invsee:
+    description: View player inventory
+    usage: /<command> <player>
+    permission: essentialx.invsee
+  fly:
+    description: Toggle flight
+    usage: /<command> [player]
+    permission: essentialx.fly
+  god:
+    description: Toggle god mode
+    usage: /<command> [player]
+    permission: essentialx.god
+  heal:
+    description: Heal yourself or another player
+    usage: /<command> [player]
+    permission: essentialx.heal
+  feed:
+    description: Feed yourself or another player
+    usage: /<command> [player]
+    permission: essentialx.feed
+  tp:
+    description: Teleport to a player
+    usage: /<command> <player>
+    permission: essentialx.tp
+  tphere:
+    description: Teleport a player to you
+    usage: /<command> <player>
+    permission: essentialx.tphere
+  back:
+    description: Return to previous location
+    usage: /<command>
+    permission: essentialx.back
+  spawn:
+    description: Teleport to spawn
+    usage: /<command>
+    permission: essentialx.spawn
+  setspawn:
+    description: Set spawn location
+    usage: /<command>
+    permission: essentialx.setspawn
+  msg:
+    description: Send private message
+    usage: /<command> <player> <message>
+    aliases: [tell, whisper, pm, m]
+    permission: essentialx.msg
+  r:
+    description: Reply to last message
+    usage: /<command> <message>
+    aliases: [reply]
+    permission: essentialx.reply
+  ignore:
+    description: Ignore a player
+    usage: /<command> <player>
+    permission: essentialx.ignore
+  socialspy:
+    description: Toggle social spy
+    usage: /<command>
+    permission: essentialx.socialspy
+  rtp:
+    description: Random teleport
+    usage: /<command>
+    aliases: [wild, tpr]
+    permission: essentialx.rtp
+  hat:
+    description: Wear item as hat
+    usage: /<command>
+    permission: essentialx.hat
+  nick:
+    description: Change nickname
+    usage: /<command> <nickname>
+    permission: essentialx.nick
+  realname:
+    description: Find real name
+    usage: /<command> <nickname>
+    permission: essentialx.realname
+  seen:
+    description: Check last seen
+    usage: /<command> <player>
+    permission: essentialx.seen
+  ping:
+    description: Check ping
+    usage: /<command> [player]
+    permission: essentialx.ping
+  afk:
+    description: Toggle AFK status
+    usage: /<command>
+    permission: essentialx.afk
+  broadcast:
+    description: Broadcast message
+    usage: /<command> <message>
+    aliases: [bc]
+    permission: essentialx.broadcast
+  alert:
+    description: Send alert with title
+    usage: /<command> <message>
+    permission: essentialx.alert
+  motd:
+    description: Set MOTD
+    usage: /<command> <message>
+    permission: essentialx.motd
+  whois:
+    description: View player info
+    usage: /<command> <player>
+    permission: essentialx.whois
+  list:
+    description: List online players
+    usage: /<command>
+    permission: essentialx.list
+  uptime:
+    description: View server uptime
+    usage: /<command>
+    permission: essentialx.uptime
+  tps:
+    description: View server TPS
+    usage: /<command>
+    aliases: [lag]
+    permission: essentialx.tps
+
+permissions:
+  essentialx.*:
+    description: All EssentialX permissions
+    children:
+      essentialx.warp: true
+      essentialx.setwarp: true
+      essentialx.delwarp: true
+      essentialx.warps: true
+      essentialx.kit: true
+      essentialx.createkit: true
+      essentialx.deletekit: true
+      essentialx.kits: true
+      essentialx.balance: true
+      essentialx.pay: true
+      essentialx.baltop: true
+      essentialx.eco: true
+      essentialx.home: true
+      essentialx.sethome: true
+      essentialx.delhome: true
+      essentialx.homes: true
+      essentialx.kick: true
+      essentialx.ban: true
+      essentialx.unban: true
+      essentialx.mute: true
+      essentialx.unmute: true
+      essentialx.warn: true
+      essentialx.clear: true
+      essentialx.invsee: true
+      essentialx.fly: true
+      essentialx.god: true
+      essentialx.heal: true
+      essentialx.feed: true
+      essentialx.tp: true
+      essentialx.tphere: true
+      essentialx.back: true
+      essentialx.spawn: true
+      essentialx.setspawn: true
+      essentialx.msg: true
+      essentialx.reply: true
+      essentialx.ignore: true
+      essentialx.socialspy: true
+      essentialx.rtp: true
+      essentialx.hat: true
+      essentialx.nick: true
+      essentialx.realname: true
+      essentialx.seen: true
+      essentialx.ping: true
+      essentialx.afk: true
+      essentialx.broadcast: true
+      essentialx.alert: true
+      essentialx.motd: true
+      essentialx.whois: true
+      essentialx.list: true
+      essentialx.uptime: true
+      essentialx.tps: true
+  essentialx.home.max.1:
+    description: Max 1 home
+    default: true
+  essentialx.home.max.3:
+    description: Max 3 homes
+    default: op
+  essentialx.home.max.5:
+    description: Max 5 homes
+    default: op
+  essentialx.home.max.unlimited:
+    description: Unlimited homes
+    default: op
